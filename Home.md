@@ -1,0 +1,2 @@
+Welcome to the proyecto2 wiki!
+<a href="http://es.blingee.com/blingee/view/121181177-el-mundo-de-PETER-PAN" target="_blank" title="el mundo de PETER PAN"><img alt="el mundo de PETER PAN" border="0" height="160" src="http://image.blingee.com/images18/content/output/000/000/000/739/715751508_1064499.gif" title="el mundo de PETER PAN" width="160" /></a><br /><a href="http://es.blingee.com/pictures/el-mundo-de-nini" target="_blank" title="el mundo de nini Fotografías"><font size="2">el mundo de nini Fotografías</font></a><br /><br />
